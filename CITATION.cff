@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Si utiliza estos scripts, cite el repositorio y el commit correspondiente."
+title: "PlanoCheck"
+type: software
+authors:
+  - given-names: "Randall"
+    family-names: "Vargas Li"
+repository-code: "https://github.com/ranvli/planocheck"

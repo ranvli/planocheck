@@ -1,0 +1,33 @@
+# Python y herramientas locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Configuración del equipo e IDE
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Entradas locales y resultados generados
+/data/
+/demostrador/data/
+/demostrador/canonical.json
+/demostrador/index.json
+/demostrador/verification.json
+/results/
+/diagnostico/
+
+# Archivos de evidencia y documentos externos
+*.pdf
+*.xlsx
+*.zip
+*.tsv
+*.stderr
