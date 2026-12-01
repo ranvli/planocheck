@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Si utiliza estos scripts, cite el repositorio y el commit correspondiente."
+message: "Si utiliza el código del Ing. Randall Vargas Li, cite el repositorio y el commit correspondiente."
 title: "PlanoCheck"
 type: software
 authors:

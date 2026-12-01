@@ -1,5 +1,7 @@
 # Reproducibilidad
 
+Código de apoyo para la tesis de maestría en Ingeniería del Software del **Ing. Randall Vargas Li**, Universidad CENFOTEC. Área de inteligencia artificial y aprendizaje automático (AI/ML).
+
 ## Piloto y contraste controlado
 
 El generador conserva los casos C0001 a C0015, la revisión R00 y la generación determinista de PDF. El piloto usa la página 1 a 300 dpi en escala de grises, Tesseract `eng`, modo de segmentación 11, un hilo y tres corridas. Guarda la huella del PDF, de cada TSV y, cuando puede localizarlo, del archivo `eng.traineddata`.

@@ -1,6 +1,10 @@
 # PlanoCheck
 
-Demostrador y piloto OCR de PIA-01 sobre la consistencia entre planos de ensamblaje, sus listas internas de piezas y las listas de materiales externas (BOM). Material de acompañamiento de Randall Vargas Li, Universidad CENFOTEC.
+Código de apoyo para la tesis de la **Maestría en Ingeniería del Software con énfasis en Inteligencia Artificial** de la Universidad CENFOTEC. El trabajo se enmarca en **inteligencia artificial y aprendizaje automático (AI/ML)**.
+
+**Ing. Randall Vargas Li**
+
+PlanoCheck reúne el demostrador y el piloto OCR de PIA-01 sobre la consistencia entre planos de ensamblaje, sus listas internas de piezas y las listas de materiales externas (BOM).
 
 ## Qué puedes ejecutar
 
